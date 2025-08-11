@@ -1,0 +1,18 @@
+spring:
+  servlet:
+    multipart:
+      max-request-size: 200MB
+      max-file-size: 200MB
+  http:
+    multipart:
+      max-request-size: 200MB
+      max-file-size: 200MB
+
+app:
+  kafka:
+    url: ${KAFKA_BOOTSTRAP:kafka1:19092}
+    groupId: ${KAFKA_GROUP_ID:test}
+  mongo:
+    url: ${MONGODB_URI:mongodb://mongodb:27017/explainer}
+    database:
+      name: ${MONGODB_DATABASE_NAME:explainer}
